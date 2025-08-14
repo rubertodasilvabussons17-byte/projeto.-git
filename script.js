@@ -2,3 +2,5 @@
 "console.log('bemvindo ao git');" 
 "console.log('bemvindo ao git');" 
 "console. log('bemvindo ao git');" 
+"let contador =0; " 
+"console.log('contador:' , contador);" 
